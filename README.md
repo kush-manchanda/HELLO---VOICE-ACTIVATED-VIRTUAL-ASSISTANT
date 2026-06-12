@@ -1,2 +1,3 @@
 # HELLO---VOICE-ACTIVATED-VIRTUAL-ASSISTANT
-HELLO is a smart voice-activated Python assistant that listens for your wake word and executes commands instantly! Open websites, play music, and interact hands-free using speech recognition and text-to-speech. A sleek beginner-friendly AI project bringing automation to life
+HELLO is an intelligent voice assistant built with Python that enables users to control their system using natural voice commands. Leveraging speech recognition, text-to-speech, and automation techniques, it can perform a variety of tasks efficiently while providing a hands-free and interactive user experience. This project highlights the integration of AI concepts with real-world productivity tools.
+
